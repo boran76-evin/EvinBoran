@@ -1,0 +1,14 @@
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\bin\Debug\net10.0\Modul7_2.exe
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\bin\Debug\net10.0\Modul7_2.deps.json
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\bin\Debug\net10.0\Modul7_2.runtimeconfig.json
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\bin\Debug\net10.0\Modul7_2.dll
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\bin\Debug\net10.0\Modul7_2.pdb
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.AssemblyInfoInputs.cache
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.AssemblyInfo.cs
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.csproj.CoreCompileInputs.cache
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.dll
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\refint\Modul7_2.dll
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.pdb
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\Modul7_2.genruntimeconfig.cache
+C:\Users\EXCALIBUR\source\repos\EvinBoran\Modul7_2\Modul7_2\obj\Debug\net10.0\ref\Modul7_2.dll

@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EBB1953-D2A6-447B-8381-C9CF3865624B}|Modul8_2\\Modul8_2.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EBB1953-D2A6-447B-8381-C9CF3865624B}|Modul8_2\\Modul8_2.csproj|solutionrelative:modul8_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EBB1953-D2A6-447B-8381-C9CF3865624B}|Modul8_2\\Modul8_2.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_2\\models\\okulyonetim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EBB1953-D2A6-447B-8381-C9CF3865624B}|Modul8_2\\Modul8_2.csproj|solutionrelative:modul8_2\\models\\okulyonetim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\sekiller\\silindir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\sekiller\\silindir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\sekiller\\sekil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\sekiller\\sekil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\sekiller\\kure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\sekiller\\kure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\sekiller\\daire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\sekiller\\daire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\models\\ogretmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\models\\ogretmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\models\\ogrenci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\models\\ogrenci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\models\\mudur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\models\\mudur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|c:\\users\\excalibur\\source\\repos\\evinboran\\modul8_1\\modul8_1\\models\\insan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F36061-4206-0330-9233-715B8482993E}|Modul8_1\\Modul8_1.csproj|solutionrelative:modul8_1\\models\\insan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Program.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Program.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Program.cs",
+              "RelativeToolTip": "Modul8_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:46:51.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kure.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Kure.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Sekiller\\Kure.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Kure.cs",
+              "RelativeToolTip": "Modul8_1\\Sekiller\\Kure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:45:36.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Daire.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Daire.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Sekiller\\Daire.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Daire.cs",
+              "RelativeToolTip": "Modul8_1\\Sekiller\\Daire.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:44:50.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sekil.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Sekil.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Sekiller\\Sekil.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Sekil.cs",
+              "RelativeToolTip": "Modul8_1\\Sekiller\\Sekil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:44:02.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mudur.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Mudur.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Models\\Mudur.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Mudur.cs",
+              "RelativeToolTip": "Modul8_1\\Models\\Mudur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:42:17.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ogretmen.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Ogretmen.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Models\\Ogretmen.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Ogretmen.cs",
+              "RelativeToolTip": "Modul8_1\\Models\\Ogretmen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:41:26.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ogrenci.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Ogrenci.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Models\\Ogrenci.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Ogrenci.cs*",
+              "RelativeToolTip": "Modul8_1\\Models\\Ogrenci.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:40:54.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OkulYonetim.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_2\\Models\\OkulYonetim.cs",
+              "RelativeDocumentMoniker": "Modul8_2\\Models\\OkulYonetim.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_2\\Models\\OkulYonetim.cs",
+              "RelativeToolTip": "Modul8_2\\Models\\OkulYonetim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:29:11.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Silindir.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Silindir.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Sekiller\\Silindir.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Sekiller\\Silindir.cs",
+              "RelativeToolTip": "Modul8_1\\Sekiller\\Silindir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:45:47.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_2\\Program.cs",
+              "RelativeDocumentMoniker": "Modul8_2\\Program.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_2\\Program.cs",
+              "RelativeToolTip": "Modul8_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:34:02.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Insan.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Insan.cs",
+              "RelativeDocumentMoniker": "Modul8_1\\Models\\Insan.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\source\\repos\\EvinBoran\\Modul8_1\\Modul8_1\\Models\\Insan.cs",
+              "RelativeToolTip": "Modul8_1\\Models\\Insan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:40:07.672Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
